@@ -60,6 +60,7 @@ operator reads a PR and decides it.
 | `to-questionnaire`   | upstream | Turn a decision only someone else can make into questions    |
 | `wait-what`          | upstream | Re-explain a message that did not land                       |
 | `teach`              | upstream | Multi-session teaching in a stateful workspace               |
+| `mentoring`          | owned    | Teach through real work, and keep the learning map           |
 
 ## Provenance
 
@@ -78,9 +79,9 @@ checkout rather than vendored:
 scripts/link-skills.sh
 ```
 
-That symlinks each skill into `~/.claude/skills`, where Claude Code and
-OpenCode pick it up in every project, so an edit here is live in the next
-session. Re-run it after adding, renaming or deleting a skill.
+That symlinks the skills in the script's `LINKED` list into `~/.claude/skills`,
+where Claude Code and OpenCode pick them up in every project, so an edit here is
+live in the next session. Re-run it after changing the list.
 
 A repo that must work without this checkout on the machine vendors instead,
 as below. For now that is only `afk-agent`, whose unattended runs can't depend
