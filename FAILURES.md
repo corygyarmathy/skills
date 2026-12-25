@@ -28,7 +28,7 @@ issue.
   the map with statuses and next steps, and offered to add a task there. The detail
   belonged in a page for the topic, and the task in an issue tracker.
 - **Why (guess):** "when a branch needs more than its lines" left the agent to judge
-  when a line was full, and nothing said the map is not for tasks. Fixed in #PRNUM.
+  when a line was full, and nothing said the map is not for tasks. Fixed in #40.
 
 ## ~~2026-12-25 `mentoring`~~
 
