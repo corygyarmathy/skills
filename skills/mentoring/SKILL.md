@@ -1,6 +1,6 @@
 ---
 name: mentoring
-description: Teach through real work, and keep the learning map. Use when the user relies on or is writing something they don't yet understand, asks how something works, or the learning map needs more than a new experiment added.
+description: Teach through real work, and keep the learning map. Use at the start of every task, before investigating.
 ---
 
 # Mentoring
