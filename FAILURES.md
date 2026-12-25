@@ -22,6 +22,14 @@ issue.
 - **Why (guess):** the line in the skill, or the missing one, that let it.
 -->
 
+## ~~2026-12-25 `mentoring`~~
+
+- **What happened:** asked to help troubleshoot a service the user relies on, the
+  agent gave the whole diagnosis without loading the skill. It should have
+  loaded it first and asked for the user's best guess.
+- **Why (guess):** the trigger, "relies on something they don't yet understand",
+  needed a judgement the agent never stopped to make. Fixed in #39.
+
 ## ~~2026-10-08 `reviewing-changes`~~
 
 - **What happened:** reviewing a skills change, a Correctness finding cited
