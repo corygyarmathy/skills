@@ -24,6 +24,14 @@ issue.
 
 ## ~~2026-12-25 `mentoring`~~
 
+- **What happened:** the agent recorded a topic's progress by growing its line in
+  the map with statuses and next steps, and offered to add a task there. The detail
+  belonged in a page for the topic, and the task in an issue tracker.
+- **Why (guess):** "when a branch needs more than its lines" left the agent to judge
+  when a line was full, and nothing said the map is not for tasks. Fixed in #PRNUM.
+
+## ~~2026-12-25 `mentoring`~~
+
 - **What happened:** asked to help troubleshoot a service the user relies on, the
   agent gave the whole diagnosis without loading the skill. It should have
   loaded it first and asked for the user's best guess.

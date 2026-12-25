@@ -65,9 +65,12 @@ lines, rewritten in place:
 - Grow a branch only where the user is working.
 - Once a topic and everything under it is solid, fold it into one line. Unfold it if
   it turns out shaky; stepping back down is normal.
-- When a branch needs more than its lines, such as what confused them or what to try
-  next, give it a `<topic>.md` beside the map and link it. Read that only when
-  working on the topic, and rewrite it to a page.
+- A topic's line is its name, level and `needs:`. Everything else, such as what they
+  showed, what confused them or what to explore next, goes in a `<topic>.md` beside
+  the map, with the topic's name linking to it. Read that only when working on the
+  topic, and rewrite it to a page.
+- The map and its pages hold what to learn. Work to be done goes in the issue tracker
+  of the project it belongs to.
 - Drop experiments that were removed. Move those that stayed into the tree.
 
 Tell the user in one line when you change it.
